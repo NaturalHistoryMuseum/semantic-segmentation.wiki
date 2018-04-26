@@ -15,7 +15,7 @@ In the diagram, **f<sup>(1)</sup>** and **f<sup>(2)</sup>** represent smaller ne
 ### Training and testing
 The network is used slightly differently depending on the type of input:
 * For **labelled data** - images with corresponding class maps and instance maps - the entire network is used. Input data *x* is fed forward through the network such that there are outputs y<sub>classes</sub>, y<sub>instances</sub>, and x̂ which represent the predicted class map, predicted instance map, and denoised input respectively. These can be compared with the ground truth data to find the costs - including C<sub>1</sub> and C<sub>2</sub>.
-* For **unlablled data** - only images - then only the reconstruction branch is used, and the only costs are C<sub>1</sub> and C<sub>2</sub>.
+* For **unlabelled data** - only images - then only the reconstruction branch is used, and the only costs are C<sub>1</sub> and C<sub>2</sub>.
 
 ### Inference
 For predicting classes and instances for a new image, only the segmentation branch is necessary and so there is less computation than at training time. This is the done using the `forward_clean(self, x)` method of `SemanticInstanceSegmentation`.
