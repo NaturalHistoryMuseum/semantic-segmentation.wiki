@@ -1,1 +1,1 @@
-![Network architecture](https://raw.githubusercontent.com/NaturalHistoryMuseum/semantic-segmentation/master/network.svg)
+[[https://github.com/NaturalHistoryMuseum/semantic-segmentation/master/network.svg]]
