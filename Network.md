@@ -1,1 +1,0 @@
-[[https://github.com/NaturalHistoryMuseum/semantic-segmentation/master/network.svg]]
